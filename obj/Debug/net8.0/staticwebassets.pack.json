@@ -1,0 +1,49 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\agustina.png",
+      "PackagePath": "staticwebassets\\imagenes\\agustina.png"
+    },
+    {
+      "Id": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\lucas.png",
+      "PackagePath": "staticwebassets\\imagenes\\lucas.png"
+    },
+    {
+      "Id": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\mateo.png",
+      "PackagePath": "staticwebassets\\imagenes\\mateo.png"
+    },
+    {
+      "Id": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\valentina.png",
+      "PackagePath": "staticwebassets\\imagenes\\valentina.png"
+    },
+    {
+      "Id": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.GrupoWeb.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.GrupoWeb.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.GrupoWeb.props",
+      "PackagePath": "build\\GrupoWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.GrupoWeb.props",
+      "PackagePath": "buildMultiTargeting\\GrupoWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.GrupoWeb.props",
+      "PackagePath": "buildTransitive\\GrupoWeb.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

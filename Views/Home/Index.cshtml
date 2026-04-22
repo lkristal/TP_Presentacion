@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Bienvenido a la Pagina de Presentacion del Grupo</h1>
+    @foreach(Integrante integrante in ViewBag.Grupo.Values)
+    {
+        <div class="card mb-3" style="max-width: 540px; margin: auto;">
+            <div class="row g-0">
+                <div class="col-md-4">
+                    <a href='@Url.Action("GetIntegrante", "Home", new { dni = integrante.GetDNI() })'>
+                        <img src="/imagenes/@integrante.GetFoto()" class="img-fluid rounded-start" alt="@integrante.GetNombre()">
+                    </a>
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body">
+                        <a href='@Url.Action("GetIntegrante", "Home", new { dni = integrante.GetDNI() })'>
+                            <h5 class="card-title">@integrante.GetNombre()</h5>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>

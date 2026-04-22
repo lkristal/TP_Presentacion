@@ -1,0 +1,640 @@
+{
+  "Version": 1,
+  "Hash": "B1Va5v9R47Jzo4ajjjP8EiQLB2pLjtgktVR3dZiKge0=",
+  "Source": "GrupoWeb",
+  "BasePath": "_content/GrupoWeb",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "GrupoWeb\\wwwroot",
+      "Source": "GrupoWeb",
+      "ContentRoot": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\",
+      "BasePath": "_content/GrupoWeb",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\css\\site.css",
+      "SourceId": "GrupoWeb",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\",
+      "BasePath": "_content/GrupoWeb",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "g2kcm8n1wa",
+      "Integrity": "mJZytxQb0PYpEpkYpeHur6PbegCTJ7WPntGMT8LksOg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\agustina.png",
+      "SourceId": "GrupoWeb",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\",
+      "BasePath": "_content/GrupoWeb",
+      "RelativePath": "imagenes/agustina#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "qmt9dbqrrl",
+      "Integrity": "QpeQJWHaZLQdh/UCNBqCxtdYJfqUegYKCHO6E6Xl+7w=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\agustina.png"
+    },
+    {
+      "Identity": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\lucas.png",
+      "SourceId": "GrupoWeb",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\",
+      "BasePath": "_content/GrupoWeb",
+      "RelativePath": "imagenes/lucas#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4o8hggm5as",
+      "Integrity": "3Mnyyf3lAZ2w4IJB2B7JL7bBMKp6V6itLl1OSgSOZC0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\lucas.png"
+    },
+    {
+      "Identity": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\mateo.png",
+      "SourceId": "GrupoWeb",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\",
+      "BasePath": "_content/GrupoWeb",
+      "RelativePath": "imagenes/mateo#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ajoeelsqo7",
+      "Integrity": "tvU8letSyNMLTLv8u2taAGM7z2VVAGrvwFbbgr1IzF4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\mateo.png"
+    },
+    {
+      "Identity": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\valentina.png",
+      "SourceId": "GrupoWeb",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\",
+      "BasePath": "_content/GrupoWeb",
+      "RelativePath": "imagenes/valentina#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "d1sibdzkml",
+      "Integrity": "cc2nIqLfmjN6CZaWpc41TWfzxCj4IHwgQTJjosxTJFQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\valentina.png"
+    },
+    {
+      "Identity": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\js\\site.js",
+      "SourceId": "GrupoWeb",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\",
+      "BasePath": "_content/GrupoWeb",
+      "RelativePath": "js/site#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jhas1wkujn",
+      "Integrity": "FwXa997nca9F8EqQ/nGJLN7QZTn3p666Rz7E1JiBYkk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\site.js"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17741"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mJZytxQb0PYpEpkYpeHur6PbegCTJ7WPntGMT8LksOg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Apr 2026 21:23:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mJZytxQb0PYpEpkYpeHur6PbegCTJ7WPntGMT8LksOg="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.g2kcm8n1wa.css",
+      "AssetFile": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17741"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mJZytxQb0PYpEpkYpeHur6PbegCTJ7WPntGMT8LksOg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Apr 2026 21:23:41 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "g2kcm8n1wa"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mJZytxQb0PYpEpkYpeHur6PbegCTJ7WPntGMT8LksOg="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/agustina.png",
+      "AssetFile": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\agustina.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7994"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QpeQJWHaZLQdh/UCNBqCxtdYJfqUegYKCHO6E6Xl+7w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Apr 2026 21:24:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-QpeQJWHaZLQdh/UCNBqCxtdYJfqUegYKCHO6E6Xl+7w="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/agustina.qmt9dbqrrl.png",
+      "AssetFile": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\agustina.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7994"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QpeQJWHaZLQdh/UCNBqCxtdYJfqUegYKCHO6E6Xl+7w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Apr 2026 21:24:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "qmt9dbqrrl"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/agustina.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-QpeQJWHaZLQdh/UCNBqCxtdYJfqUegYKCHO6E6Xl+7w="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/lucas.4o8hggm5as.png",
+      "AssetFile": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\lucas.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7359"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3Mnyyf3lAZ2w4IJB2B7JL7bBMKp6V6itLl1OSgSOZC0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Apr 2026 21:24:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4o8hggm5as"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/lucas.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3Mnyyf3lAZ2w4IJB2B7JL7bBMKp6V6itLl1OSgSOZC0="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/lucas.png",
+      "AssetFile": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\lucas.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7359"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3Mnyyf3lAZ2w4IJB2B7JL7bBMKp6V6itLl1OSgSOZC0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Apr 2026 21:24:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3Mnyyf3lAZ2w4IJB2B7JL7bBMKp6V6itLl1OSgSOZC0="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/mateo.ajoeelsqo7.png",
+      "AssetFile": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\mateo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7161"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tvU8letSyNMLTLv8u2taAGM7z2VVAGrvwFbbgr1IzF4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Apr 2026 21:24:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ajoeelsqo7"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/mateo.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tvU8letSyNMLTLv8u2taAGM7z2VVAGrvwFbbgr1IzF4="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/mateo.png",
+      "AssetFile": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\mateo.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7161"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tvU8letSyNMLTLv8u2taAGM7z2VVAGrvwFbbgr1IzF4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Apr 2026 21:24:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tvU8letSyNMLTLv8u2taAGM7z2VVAGrvwFbbgr1IzF4="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/valentina.d1sibdzkml.png",
+      "AssetFile": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\valentina.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7153"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cc2nIqLfmjN6CZaWpc41TWfzxCj4IHwgQTJjosxTJFQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Apr 2026 21:24:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "d1sibdzkml"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/valentina.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-cc2nIqLfmjN6CZaWpc41TWfzxCj4IHwgQTJjosxTJFQ="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/valentina.png",
+      "AssetFile": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\imagenes\\valentina.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7153"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cc2nIqLfmjN6CZaWpc41TWfzxCj4IHwgQTJjosxTJFQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Apr 2026 21:24:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-cc2nIqLfmjN6CZaWpc41TWfzxCj4IHwgQTJjosxTJFQ="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.jhas1wkujn.js",
+      "AssetFile": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\js\\site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2637"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FwXa997nca9F8EqQ/nGJLN7QZTn3p666Rz7E1JiBYkk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Apr 2026 21:23:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jhas1wkujn"
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-FwXa997nca9F8EqQ/nGJLN7QZTn3p666Rz7E1JiBYkk="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js",
+      "AssetFile": "C:\\Leo\\ORT\\Tps\\TPIntegrantes\\GrupoWeb\\wwwroot\\js\\site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2637"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FwXa997nca9F8EqQ/nGJLN7QZTn3p666Rz7E1JiBYkk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Apr 2026 21:23:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-FwXa997nca9F8EqQ/nGJLN7QZTn3p666Rz7E1JiBYkk="
+        }
+      ]
+    }
+  ]
+}

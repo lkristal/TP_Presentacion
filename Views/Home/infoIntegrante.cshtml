@@ -1,0 +1,33 @@
+<h1>@ViewBag.Integrante.GetNombre()</h1>
+<div class="card mb-3" style="max-width: 540px; margin: auto;">
+    <div class="row g-0">
+        <div class="col-md-4">
+            <img src="/imagenes/@ViewBag.Integrante.GetFoto()" class="img-fluid rounded-start" alt="@ViewBag.Integrante.GetNombre()">
+        </div>
+        <div class="col-md-8">
+            <div class="card-body">
+                <h5 class="card-title">@ViewBag.Integrante.GetNombre()</h5>
+                <p class="card-text">@ViewBag.Integrante.GetFechaNacimiento()</p>
+                    <div class="card-body">
+                            <h5 class="card-title">Familiares</h5>
+                            <h6 class="card-body">
+                                @foreach(string familiar in ViewBag.Integrante.GetFamiliares())
+                                {
+                                    <p class="card-text">- @familiar</p>
+                                }
+                            </h5>
+                    </div>
+                    <div class="card-body">
+                            <h5 class="card-title">Intereses</h5>
+                            <h6 class="card-body">
+                                @foreach(string hobby in ViewBag.Integrante.GetIntereses())
+                                {
+                                    <p class="card-text">- @hobby</p>
+                                }
+                            </h5>
+                    </div>
+
+            </div>
+        </div>
+    </div>
+</div>
